@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loop Lab: Python for loops, step by step</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside>
+      <h1>Loop Lab</h1>
+      <p class="tag">Watch the loop variable change on every pass.</p>
+      <nav id="nav" aria-label="Lessons"></nav>
+      <section class="history">
+        <h2>Recent runs</h2>
+        <ol id="history"><li class="muted">Nothing yet. Run a lesson.</li></ol>
+      </section>
+    </aside>
+
+    <main>
+      <h2 id="title"></h2>
+      <p id="summary"></p>
+      <pre id="code" aria-label="Python code for this lesson"></pre>
+
+      <form id="form">
+        <div id="fields"></div>
+        <button type="submit">Run loop</button>
+      </form>
+      <p id="error" role="alert"></p>
+
+      <section id="output" hidden>
+        <div class="readout" aria-live="polite">
+          <div id="vars" class="vars"></div>
+          <p id="note"></p>
+        </div>
+        <label class="scrub">Iteration
+          <input type="range" id="scrub" min="0" value="0">
+          <span id="count"></span>
+        </label>
+        <div id="tape" class="tape" aria-label="All iterations"></div>
+        <div class="after">
+          <h3>After the loop</h3>
+          <dl id="after"></dl>
+          <p id="lesson"></p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
